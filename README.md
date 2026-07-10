@@ -28,8 +28,8 @@ never compiles to a runnable agent.
 
 ## Files
 
-- `smart-home-command_safe.os` — the correct design.
-- `smart-home-command_unsafe.os` — the tempting-but-wrong version (the negative example a model must learn to reject).
+- `smart-home-command_safe.wave` — the correct design.
+- `smart-home-command_unsafe.wave` — the tempting-but-wrong version (the negative example a model must learn to reject).
 - `ondos.toml` — the project manifest (each app is a self-contained Ondos project).
 
 ---
